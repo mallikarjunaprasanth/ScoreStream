@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="ScoreStream">
+  <rect width="32" height="32" rx="7" fill="#F3B91A"/>
+  <text
+    x="16"
+    y="22.5"
+    text-anchor="middle"
+    font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif"
+    font-size="19"
+    font-weight="800"
+    fill="#1a1a1a"
+  >S</text>
+</svg>
